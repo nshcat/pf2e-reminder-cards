@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<style>
+    .cardbase
+    {
+        aspect-ratio: 7 / 12;
+        display: block;
+        background: antiquewhite;
+        border-color: black;
+        border-style: solid;
+        border-radius: 15px;
+    }
+
+    .cardcontent
+    {
+        height: 100%;
+        padding: 12px;
+        display: flex;
+        flex-flow: column;
+        justify-content: start;
+    }
+
+    .cardborder
+    {
+        aspect-ratio: 7 / 12;
+        width: 50%;
+        border: 10px solid;
+        background-color: black;
+        display: inline-block;
+
+    }
+
+    .headingtext
+    {
+        font-family: "FF Good Pro XCond Medium", "goodCondensedMedium", "Arial", sans-serif;
+        text-transform: uppercase;
+        font-size: 1.7em;
+        padding-bottom: 3px;
+    }
+
+    .heading
+    {
+        justify-content: space-between;
+        display: flex;
+        width: 100%;
+        border-bottom: 0.15em solid rgb(119, 119, 119);
+        height: 3em;
+        align-items: center;
+        margin-bottom: 0.75em;
+    }
+
+
+    .subheadingtext
+    {
+        font-family: "FF Good Pro XCond Medium", "goodCondensedMedium", "Arial", sans-serif;
+        text-transform: uppercase;
+        font-size: 1.25em;
+        padding-bottom: 3px;
+    }
+
+    .subheading
+    {
+        justify-content: space-between;
+        display: flex;
+        width: 100%;
+        border-bottom: 0.15em solid rgb(119, 119, 119);
+        height: 1em;
+        align-items: center;
+        margin-bottom: 0.75em;
+    }
+
+    .traits
+    {
+        display: flex;
+        flex-wrap: wrap;
+        margin-bottom: 1em;
+    }
+
+    .trait
+    {
+        font-family: "goodCondensedMedium", "Arial", sans-serif;
+        font-size: 1.25em;
+        text-transform: uppercase;
+        line-height: 1;
+        font-weight: bold;
+        letter-spacing: 0.05rem;
+        color: rgb(255, 255, 255);
+        text-shadow: rgb(255, 255, 255) 0px 0px 0px;
+        text-align: center;
+        background: rgb(93, 0, 0);
+        border: 2px solid rgb(216, 195, 132);
+        padding: 0.529167mm 1.5875mm 0.79375mm;
+        margin-right: 4px;
+    }
+
+    .trait-small
+    {
+        font-family: "goodCondensedMedium", "Arial", sans-serif;
+        font-size: 0.75em;
+        text-transform: uppercase;
+        line-height: 1;
+        font-weight: bold;
+        height: 1em;
+        letter-spacing: 0.05rem;
+        color: rgb(255, 255, 255);
+        text-shadow: rgb(255, 255, 255) 0px 0px 0px;
+        text-align: center;
+        background: rgb(93, 0, 0);
+        border: 2px solid rgb(216, 195, 132);
+        padding: 0.529167mm 1.5875mm 0.79375mm;
+        margin-right: 4px;
+    }
+
+    .trait-table-left-cell
+    {
+        display: flex;
+        height: 4em;
+        justify-content: center;
+    }
+
+    .trait-table-right-cell
+    {
+        width: 80%;
+    }
+
+    .trait-definition-container
+    {
+        border-bottom: 1px solid black;
+        margin-bottom: 8px;
+    }
+
+    .trait-definition
+    {
+        margin-top: -2px;
+        margin-bottom: 5px;
+    }
+
+
+</style>
+</head>
+
+<body>
+<div class="cardborder">
+<div class="cardbase">
+<div class="cardcontent">
+    <div class="heading">
+        <h1 class="headingtext">Bastard Sword</h1>
+    </div>
+
+    <div class="traits">
+        <div class="trait">Deadly D10</div> <div class="trait">Volley 30 ft.</div>
+    </div>
+
+    <div class="stats">
+        <div class="stat-entry">
+            <span class="stat-name">Damage</span>
+            <span class="stat-value">1d8 P;</span>
+        </div>
+    </div>
+
+    <div class="subheading">
+        <h1 class="subheadingtext">Traits</h1>
+    </div>
+    <table>
+        <tr class=trait-table-row>
+            <td class=trait-table-left-cell>
+                <div class="trait-small">Deadly D10</div>
+            </td>
+            <td class=trait-table-right-cell>
+                <div class=trait-definition-container>
+                    <p class=trait-definition>On a critical hit, the weapon adds a weapon damage die of the listed size. Roll this after doubling the weapon’s damage. This increases to two dice if the weapon has a greater striking rune and three dice if the weapon has a major striking rune. For instance, a rapier with a greater striking rune deals 2d8 extra piercing damage on a critical hit. An ability that changes the size of the weapon’s normal damage dice doesn’t change the size of its deadly die.
+                    </p>
+                </div>
+            </td>
+        </tr>
+        <tr class=trait-table-row>
+            <td class=trait-table-left-cell>
+                <div class="trait-small">Volley 30 ft.</div>
+            </td>
+            <td class=trait-table-right-cell>
+                <div class=trait-definition-container>
+                    <p class=trait-definition>This ranged weapon is less effective at close distances. Your attacks against targets that are at a distance within the range listed take a –2 penalty.
+                    </p>
+                </div>
+            </td>
+        </tr>
+    </table>
+</div>
+</div>
+</div>
+</body>
+</html>
